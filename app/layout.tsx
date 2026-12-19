@@ -4,6 +4,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { StickyCTA } from "@/components/sections/StickyCTA";
 import "./globals.css";
+import SnowfallEffect from "@/components/ui/SnowfallEffect";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://bogackifizjoterapia.pl"),
@@ -108,7 +109,10 @@ export default function RootLayout({
     <html lang="pl">
       <body>
         <Navbar />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1">
+          {children}
+          <SnowfallEffect />
+        </main>
         <Footer />
         <CookieBanner />
         <StickyCTA />
